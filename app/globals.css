@@ -1,0 +1,6 @@
+@import "tailwindcss";
+:root{--bg:#F4F6F4;--ink:#111111;--sage:#2F4534;--line:rgba(0,0,0,.1);--pill:rgba(255,255,255,.75)}
+[data-theme=dark]{--bg:#0F1411;--ink:#EEF2EE;--sage:#4B7255;--line:rgba(255,255,255,.14);--pill:rgba(255,255,255,.07)}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
