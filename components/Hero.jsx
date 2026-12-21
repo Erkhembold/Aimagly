@@ -1,11 +1,11 @@
 // Swap this for your own photo, e.g. "/mongolia.jpg" (put the file in /public).
-export const HERO_SRC = "/hero.svg";
+export const HERO_SRC = "/hero.jpg";
 
 export default function Hero() {
   return (
     <section className="relative h-screen w-full overflow-hidden">
-      <img src={HERO_SRC} alt="Mongolian steppe at dawn" className="absolute inset-0 h-full w-full object-cover" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,rgba(255,255,255,.8),rgba(255,255,255,.3)_40%,transparent_70%)]" />
+      <img src={HERO_SRC} alt="A herder and his horse resting on a Gobi dune, mountains and green steppe behind" className="absolute inset-0 h-full w-full object-cover" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,rgba(255,255,255,.6),rgba(255,255,255,.2)_40%,transparent_70%)]" />
       <h1 className="absolute left-6 top-10 text-[clamp(3.25rem,9vw,8.5rem)] font-semibold leading-[0.95] tracking-[-0.04em] text-[#111111] md:left-16 md:top-16">
         See Mongolia<br />clearly.
       </h1>
