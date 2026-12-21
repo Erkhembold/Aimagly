@@ -1,6 +1,7 @@
 import Hero from "../components/Hero";
 import Navbar from "../components/Navbar";
 import Showcase from "../components/Showcase";
+import FeatureCarousel from "../components/FeatureCarousel";
 
 export default function Home() {
   return (
@@ -9,6 +10,7 @@ export default function Home() {
       <div id="explore" style={{ backgroundImage: "url(/topo.svg)", backgroundSize: "cover" }}>
         <Navbar />
         <Showcase />
+        <FeatureCarousel />
       </div>
     </main>
   );
