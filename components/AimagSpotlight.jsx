@@ -9,8 +9,9 @@ const AIMAGS = [
   { id: "ulaanbaatar", name: "Ulaanbaatar", tag: "Urban Basin", note: "City air, basin microclimate & human impact.", alt: "Aerial view of Sukhbaatar Square in central Ulaanbaatar" },
 ];
 
-// Stub: replace with routing or map focus. "ulaanbaatar" is the capital, not one of the 21 aimags.
-const defaultOpen = (id) => console.log("openAimag", id);
+// Each card opens its matching lesson.
+const LESSON = { selenge: "grassland-roots", dornogovi: "soil-salinity", khuvsgul: "satellite-ndvi", ulaanbaatar: "land-rehabilitation" };
+const defaultOpen = (id) => window.location.assign(`/lessons?lesson=${LESSON[id]}`);
 
 export default function AimagSpotlight({ openAimag = defaultOpen }) {
   return (

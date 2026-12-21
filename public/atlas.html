@@ -177,6 +177,7 @@ function atlas(){
   ren.render(sc,cam);requestAnimationFrame(loop)})();
 }
 setLayer('relief'); show(sel);
+const want=R.findIndex(r=>r.n===new URLSearchParams(location.search).get('aimag')); if(want>=0)show(want);
 try{atlas()}catch(e){stage.insertAdjacentHTML('beforeend','<p style="position:absolute;top:45%;left:24px">The 3D map could not load. Use the region menu to browse all data.</p>')}
 
 // Simulated imagery
