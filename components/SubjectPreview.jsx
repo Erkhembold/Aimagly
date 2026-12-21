@@ -1,0 +1,25 @@
+const SUBJECTS = [
+  { title: "Climate & Atmosphere", text: "Why Mongolia warms faster and how rainfall shifts.", dot: "bg-sky-600" },
+  { title: "Biology", text: "How steppe roots store carbon and stop erosion.", dot: "bg-[var(--sage)]" },
+  { title: "Chemistry", text: "Soil pH, salinity, and moisture during drought.", dot: "bg-amber-600" },
+  { title: "Local Solutions", text: "Rehabilitation, native seeds, and youth action.", dot: "bg-rose-600" },
+];
+
+export default function SubjectPreview() {
+  return (
+    <section aria-labelledby="subjects-title" className="relative scroll-mt-16 bg-[var(--bg)] px-6 pb-24 pt-8 text-[var(--ink)] md:px-12">
+      <h2 id="subjects-title" className="text-4xl font-bold tracking-[-0.03em] md:text-5xl">Learn the Science</h2>
+      <p className="mt-3 text-lg opacity-65">Short, visual modules tied directly to what you see on the map.</p>
+      <ul className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
+        {SUBJECTS.map(({ title, text, dot }) => (
+          <li key={title} className="flex flex-col items-start rounded-2xl border border-[var(--line)] bg-[var(--pill)] p-6 transition hover:border-[var(--sage)]">
+            <span aria-hidden="true" className={`mb-8 h-3 w-3 rounded-full ${dot}`} />
+            <h3 className="text-lg font-semibold tracking-[-0.03em]">{title}</h3>
+            <p className="mb-6 mt-2 text-sm leading-relaxed opacity-65">{text}</p>
+            <span className="mt-auto rounded-full bg-[var(--sage)]/10 px-3 py-1 text-xs font-medium text-[var(--ink)]">3 min lesson</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
