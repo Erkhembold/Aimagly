@@ -4,6 +4,8 @@ import Showcase from "../components/Showcase";
 import FeatureCarousel from "../components/FeatureCarousel";
 import AimagSpotlight from "../components/AimagSpotlight";
 import SubjectPreview from "../components/SubjectPreview";
+import HowItWorks from "../components/HowItWorks";
+import Footer from "../components/Footer";
 
 export default function Home() {
   return (
@@ -15,6 +17,8 @@ export default function Home() {
         <FeatureCarousel />
         <AimagSpotlight />
         <SubjectPreview />
+        <HowItWorks />
+        <Footer />
       </div>
     </main>
   );
