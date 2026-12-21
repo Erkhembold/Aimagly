@@ -4,7 +4,7 @@ import data from "../data/aimags.json";
 
 export const LAYERS = [
   { id: "relief", label: "Relief", dot: "#A8A294" },
-  { id: "green", label: "Greenness", dot: "#3F7A4A" },
+  { id: "green", label: "NDVI", dot: "#3F7A4A" },
   { id: "risk", label: "Risk", dot: "#C9772F" },
 ];
 const STONE = ["#DAD7D0", "#D0CCC3", "#C5C0B5", "#B9B3A6", "#ADA698"];
