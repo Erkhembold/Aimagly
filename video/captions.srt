@@ -1,0 +1,55 @@
+1
+00:00:00,300 --> 00:00:04,300
+In Mongolia, climate change isn’t abstract—
+students see it in their own aimags.
+
+2
+00:00:04,500 --> 00:00:08,800
+Aimagly turns satellite data into
+a hands-on science classroom.
+
+3
+00:00:09,200 --> 00:00:15,000
+Students switch between Relief, NDVI, and Risk layers
+on a 3D map of Mongolia—
+
+4
+00:00:15,200 --> 00:00:19,500
+rotating and exploring every province
+
+5
+00:00:19,700 --> 00:00:24,600
+to spot green valleys, dry basins,
+and land pressure.
+
+6
+00:00:25,200 --> 00:00:30,800
+Scrolling walks through our three core pillars
+
+7
+00:00:31,000 --> 00:00:34,800
+before spotlighting contrasting ecosystems—
+from boreal forests to the Gobi.
+
+8
+00:00:35,200 --> 00:00:40,800
+Each lesson pairs climate, biology, and chemistry
+with interactive visuals
+
+9
+00:00:41,000 --> 00:00:46,800
+and instant quizzes built for
+Mongolian students.
+
+10
+00:00:47,200 --> 00:00:51,600
+With English and Mongolian support,
+open Sentinel-2 credits,
+
+11
+00:00:51,800 --> 00:00:54,600
+and student feedback built in,
+
+12
+00:00:54,800 --> 00:00:57,600
+Aimagly is ready to scale across schools.
