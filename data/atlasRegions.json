@@ -1,0 +1,313 @@
+[
+ {
+  "n": "Arkhangai",
+  "mn": "Архангай",
+  "cap": "Tsetserleg",
+  "area": 55300,
+  "v": 0.46,
+  "risk": "ok",
+  "h": 4,
+  "t": "Khangai forest-steppe",
+  "lm": [
+   "Terkhiin Tsagaan Lake",
+   "Khorgo volcano",
+   "Taikhar Rock"
+  ]
+ },
+ {
+  "n": "Bayan-Ölgii",
+  "mn": "Баян-Өлгий",
+  "cap": "Ölgii",
+  "area": 45700,
+  "v": 0.19,
+  "risk": "watch",
+  "h": 5,
+  "t": "Altai mountains",
+  "lm": [
+   "Altai Tavan Bogd",
+   "Potanin Glacier",
+   "Khoton Lake"
+  ]
+ },
+ {
+  "n": "Bayankhongor",
+  "mn": "Баянхонгор",
+  "cap": "Bayankhongor",
+  "area": 116000,
+  "v": 0.17,
+  "risk": "watch",
+  "h": 4,
+  "t": "Mountains to Gobi",
+  "lm": [
+   "Ikh Bogd Mountain",
+   "Shargaljuut hot springs"
+  ]
+ },
+ {
+  "n": "Bulgan",
+  "mn": "Булган",
+  "cap": "Bulgan",
+  "area": 48700,
+  "v": 0.45,
+  "risk": "ok",
+  "h": 2,
+  "t": "Forest-steppe",
+  "lm": [
+   "Uran Togoo volcano",
+   "Amarbayasgalant road corridor"
+  ]
+ },
+ {
+  "n": "Govi-Altai",
+  "mn": "Говь-Алтай",
+  "cap": "Altai",
+  "area": 141400,
+  "v": 0.12,
+  "risk": "high",
+  "h": 5,
+  "t": "Altai and Gobi",
+  "lm": [
+   "Eej Khairkhan",
+   "Sutai Mountain"
+  ]
+ },
+ {
+  "n": "Govisümber",
+  "mn": "Говьсүмбэр",
+  "cap": "Choir",
+  "area": 5540,
+  "v": 0.18,
+  "risk": "watch",
+  "h": 2,
+  "t": "Dry steppe",
+  "lm": [
+   "Choir Bogd Mountain"
+  ]
+ },
+ {
+  "n": "Darkhan-Uul",
+  "mn": "Дархан-Уул",
+  "cap": "Darkhan",
+  "area": 3280,
+  "v": 0.41,
+  "risk": "ok",
+  "h": 1,
+  "t": "River valley steppe",
+  "lm": [
+   "Kharaa River"
+  ]
+ },
+ {
+  "n": "Dornogovi",
+  "mn": "Дорноговь",
+  "cap": "Sainshand",
+  "area": 109500,
+  "v": 0.11,
+  "risk": "high",
+  "h": 1,
+  "t": "Gobi desert-steppe",
+  "lm": [
+   "Khamar Monastery"
+  ]
+ },
+ {
+  "n": "Dornod",
+  "mn": "Дорнод",
+  "cap": "Choibalsan",
+  "area": 123600,
+  "v": 0.36,
+  "risk": "watch",
+  "h": 1,
+  "t": "Eastern steppe",
+  "lm": [
+   "Buir Lake",
+   "Kherlen River",
+   "Dornod Mongol reserve"
+  ]
+ },
+ {
+  "n": "Dundgovi",
+  "mn": "Дундговь",
+  "cap": "Mandalgovi",
+  "area": 74700,
+  "v": 0.14,
+  "risk": "high",
+  "h": 2,
+  "t": "Desert-steppe",
+  "lm": [
+   "Baga Gazriin Chuluu",
+   "Tsagaan Suvarga"
+  ]
+ },
+ {
+  "n": "Zavkhan",
+  "mn": "Завхан",
+  "cap": "Uliastai",
+  "area": 82500,
+  "v": 0.27,
+  "risk": "watch",
+  "h": 4,
+  "t": "Mountains and dunes",
+  "lm": [
+   "Otgontenger Mountain",
+   "Bor Khyar sands"
+  ]
+ },
+ {
+  "n": "Orkhon",
+  "mn": "Орхон",
+  "cap": "Erdenet",
+  "area": 840,
+  "v": 0.37,
+  "risk": "watch",
+  "h": 2,
+  "t": "Forest-steppe",
+  "lm": [
+   "Erdenet copper mine"
+  ]
+ },
+ {
+  "n": "Övörkhangai",
+  "mn": "Өвөрхангай",
+  "cap": "Arvaikheer",
+  "area": 62900,
+  "v": 0.3,
+  "risk": "watch",
+  "h": 3,
+  "t": "Steppe and uplands",
+  "lm": [
+   "Orkhon Valley",
+   "Erdene Zuu Monastery"
+  ]
+ },
+ {
+  "n": "Ömnögovi",
+  "mn": "Өмнөговь",
+  "cap": "Dalanzadgad",
+  "area": 165400,
+  "v": 0.09,
+  "risk": "high",
+  "h": 2,
+  "t": "Gobi desert",
+  "lm": [
+   "Khongoryn Els",
+   "Bayanzag (Flaming Cliffs)",
+   "Yolyn Am",
+   "Gobi Gurvansaikhan Park"
+  ]
+ },
+ {
+  "n": "Sükhbaatar",
+  "mn": "Сүхбаатар",
+  "cap": "Baruun-Urt",
+  "area": 82300,
+  "v": 0.28,
+  "risk": "high",
+  "h": 1,
+  "t": "Eastern steppe",
+  "lm": [
+   "Dariganga volcanoes",
+   "Shiliin Bogd",
+   "Ganga Lake"
+  ]
+ },
+ {
+  "n": "Selenge",
+  "mn": "Сэлэнгэ",
+  "cap": "Sükhbaatar",
+  "area": 41200,
+  "v": 0.47,
+  "risk": "ok",
+  "h": 2,
+  "t": "River basins and forest",
+  "lm": [
+   "Amarbayasgalant Monastery",
+   "Selenge River"
+  ]
+ },
+ {
+  "n": "Töv",
+  "mn": "Төв",
+  "cap": "Zuunmod",
+  "area": 74000,
+  "v": 0.35,
+  "risk": "ok",
+  "h": 3,
+  "t": "Steppe and Khentii foothills",
+  "lm": [
+   "Hustai National Park",
+   "Manzushir Monastery"
+  ]
+ },
+ {
+  "n": "Uvs",
+  "mn": "Увс",
+  "cap": "Ulaangom",
+  "area": 69600,
+  "v": 0.21,
+  "risk": "watch",
+  "h": 3,
+  "t": "Great Lakes basin",
+  "lm": [
+   "Uvs Lake",
+   "Kharkhiraa Mountain"
+  ]
+ },
+ {
+  "n": "Khovd",
+  "mn": "Ховд",
+  "cap": "Khovd",
+  "area": 76100,
+  "v": 0.18,
+  "risk": "watch",
+  "h": 4,
+  "t": "Altai and lake basins",
+  "lm": [
+   "Khar-Us Lake",
+   "Tsambagarav Mountain"
+  ]
+ },
+ {
+  "n": "Khövsgöl",
+  "mn": "Хөвсгөл",
+  "cap": "Mörön",
+  "area": 100600,
+  "v": 0.52,
+  "risk": "ok",
+  "h": 4,
+  "t": "Taiga and mountains",
+  "lm": [
+   "Lake Khövsgöl",
+   "Darkhad Valley"
+  ]
+ },
+ {
+  "n": "Khentii",
+  "mn": "Хэнтий",
+  "cap": "Chinggis City",
+  "area": 80300,
+  "v": 0.44,
+  "risk": "ok",
+  "h": 3,
+  "t": "Forest-steppe",
+  "lm": [
+   "Burkhan Khaldun",
+   "Onon River"
+  ]
+ },
+ {
+  "n": "Ulaanbaatar",
+  "mn": "Улаанбаатар",
+  "cap": "Capital city",
+  "area": 4700,
+  "v": 0.31,
+  "risk": "watch",
+  "h": 3,
+  "t": "Tuul valley",
+  "lm": [
+   "Bogd Khan Uul",
+   "Gorkhi-Terelj Park",
+   "Gandan Monastery"
+  ]
+ }
+]
