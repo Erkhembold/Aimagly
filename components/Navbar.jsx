@@ -1,8 +1,10 @@
 "use client";
 import { useState } from "react";
+import { useLang } from "../lib/i18n";
 
 export default function Navbar() {
   const [dark, setDark] = useState(false);
+  const { lang, setLang, t } = useLang();
   const toggle = () => {
     const next = !dark;
     setDark(next);
@@ -16,10 +18,16 @@ export default function Navbar() {
         </svg>
         Aimagly
       </a>
-      <div className="flex items-center gap-5 text-sm">
-        <a href="/atlas.html" className="hover:opacity-70">Explore Map</a>
-        <a href="/lessons" className="hover:opacity-70">Lessons</a>
-        <button onClick={toggle} aria-label={dark ? "Switch to light mode" : "Switch to dark mode"} className="grid h-9 w-9 place-items-center rounded-full border border-[var(--line)] transition hover:scale-105">
+      <div className="flex items-center gap-3 text-sm sm:gap-5">
+        <a href="/map" className="hover:opacity-70">{t("nav.map")}</a>
+        <a href="/lessons" className="hover:opacity-70">{t("nav.lessons")}</a>
+        <a href="/about" className="hover:opacity-70">{t("nav.about")}</a>
+        <div role="group" aria-label={t("nav.langLabel")} className="flex items-center rounded-full border border-[var(--line)] p-0.5 text-xs font-semibold">
+          {["en", "mn"].map((l) => (
+            <button key={l} onClick={() => setLang(l)} aria-pressed={lang === l} lang={l} className={`rounded-full px-2.5 py-1.5 transition ${lang === l ? "bg-[var(--sage)] text-white" : "opacity-60 hover:opacity-100"}`}>{l.toUpperCase()}</button>
+          ))}
+        </div>
+        <button onClick={toggle} aria-label={dark ? t("nav.toLight") : t("nav.toDark")} className="grid h-9 w-9 place-items-center rounded-full border border-[var(--line)] transition hover:scale-105">
           {dark ? "☀" : "☾"}
         </button>
       </div>
