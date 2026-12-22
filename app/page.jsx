@@ -5,6 +5,7 @@ import FeatureCarousel from "../components/FeatureCarousel";
 import AimagSpotlight from "../components/AimagSpotlight";
 import SubjectPreview from "../components/SubjectPreview";
 import HowItWorks from "../components/HowItWorks";
+import AboutFeedback from "../components/AboutFeedback";
 import Footer from "../components/Footer";
 
 export default function Home() {
@@ -18,6 +19,7 @@ export default function Home() {
         <AimagSpotlight />
         <SubjectPreview />
         <HowItWorks />
+        <AboutFeedback />
         <Footer />
       </div>
     </main>
