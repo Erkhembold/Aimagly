@@ -108,8 +108,8 @@ export default function Atlas3D() {
         if (!down) {
           const b = c.getBoundingClientRect();
           ray.setFromCamera({ x: ((e.clientX - b.left) / b.width) * 2 - 1, y: 1 - ((e.clientY - b.top) / b.height) * 2 }, cam);
-          const h = ray.intersectObjects(meshes)[0];
-          setHover(h ? { i: h.object.userData.i, x: e.clientX - b.left, y: e.clientY - b.top } : null);
+          const h = ray.intersectObjects(meshes, false)[0];
+          setHover(h && h.object.userData.i != null ? { i: h.object.userData.i, x: e.clientX - b.left, y: e.clientY - b.top } : null);
           return;
         }
         const dx = e.clientX - down[0], dy = e.clientY - down[1];
@@ -124,7 +124,7 @@ export default function Atlas3D() {
         if (moved > 6) return;
         const b = c.getBoundingClientRect();
         ray.setFromCamera({ x: ((e.clientX - b.left) / b.width) * 2 - 1, y: 1 - ((e.clientY - b.top) / b.height) * 2 }, cam);
-        const h = ray.intersectObjects(meshes)[0];
+        const h = ray.intersectObjects(meshes, false)[0];
         if (h) { const i = h.object.userData.i; setSel(i); focus(i); }
       };
       c.onpointerleave = () => { wheel = false; setHover(null); };
@@ -168,7 +168,7 @@ export default function Atlas3D() {
   const series = YEARS.map((y) => A.scores[y]), lo = Math.min(...series), span = Math.max(Math.max(...series) - lo, 10);
   const sx = (n) => n * 80, sy = (v) => 54 - ((v - lo) / span) * 46;
   const pts = series.map((v, n) => `${sx(n)},${sy(v)}`).join(" ");
-  const trend = A.changePts === 0 ? t("map.flat") : `${A.changePts > 0 ? "↑" : "↓"} ${Math.abs(A.changePts)} ${t("map.since")}`;
+  const trend = A.changePts === 0 ? t("map.flat") : `${A.changePts > 0 ? "↑" : "↓"} ${Math.abs(A.changePts)} ${Math.abs(A.changePts) === 1 && lang === "en" ? "pt since 2021" : t("map.since")}`;
   const trendColor = A.changePts >= 0 ? UP : DOWN;
   const riskLabel = { high: t("map.riskHigh"), watch: t("map.riskWatch"), ok: t("map.riskOk") }[r.risk];
   const pill = (on) => `rounded-full border border-[var(--line)] px-4 py-2 text-sm font-medium transition ${on ? "bg-[var(--sage)] text-white" : "bg-[var(--pill)] hover:opacity-80"}`;
@@ -199,7 +199,7 @@ export default function Atlas3D() {
           <button aria-label={t("map.zoomOut")} onClick={() => api.current?.zoom(1.25)} className={pill(false)}>−</button>
           <button onClick={() => api.current?.home()} className={pill(false)}>{t("map.reset")}</button>
         </div>
-        <div className="absolute bottom-5 right-4 max-w-[60%] rounded-xl max-md:bottom-20 border border-[var(--line)] bg-[var(--bg)] px-3 py-1.5 text-xs">
+        <div className="absolute bottom-5 right-4 max-w-[50%] rounded-xl max-md:bottom-20 border border-[var(--line)] bg-[var(--bg)] px-3 py-1.5 text-xs">
           {layer === "risk" ? (
             <><span style={{ color: RISK_C.high }}>■ {t("map.high")}</span> <span style={{ color: RISK_C.watch }}>■ {t("map.watch")}</span> <span style={{ color: RISK_C.ok }}>■ {t("map.ok")}</span></>
           ) : layer === "ndvi" ? <GreenLegend t={t} /> : t("map.legendRelief")}
@@ -229,7 +229,7 @@ export default function Atlas3D() {
         <p className="text-sm font-medium">{name} • {sc}/100 • {t(`cat.${bandOf(sc)}`)}</p>
         <span className="mt-2 inline-block rounded-full border px-3 py-1 text-xs font-semibold" style={{ color: trendColor, borderColor: trendColor }}>{trend}</span>
         <p className="mt-4 text-xs opacity-60">{t("map.trend")} · {t("map.avg")}: {A.avg5yr}/100</p>
-        <svg viewBox="-12 0 332 84" width="100%" role="img" aria-label={`${t("map.trend")}: ${series.join(", ")}`}>
+        <svg viewBox="-14 0 362 84" width="100%" role="img" aria-label={`${t("map.trend")}: ${series.join(", ")}`}>
           <polyline points={pts} fill="none" stroke={trendColor} strokeWidth="2" />
           {series.map((v, n) => <g key={n}><circle cx={sx(n)} cy={sy(v)} r={YEARS[n] === year ? 5 : 3} fill={trendColor} /><text x={sx(n)} y="80" textAnchor="middle" fontSize="9" fill="currentColor" opacity=".6">{YEARS[n]}</text></g>)}
         </svg>
