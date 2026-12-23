@@ -16,7 +16,7 @@ export default function Ecosystem360Modal({ id, onClose }: { id: EcosystemId; on
   const closeBtn = useRef<HTMLButtonElement>(null);
   const [status, setStatus] = useState<Status>("checking");
   const [spot, setSpot] = useState<Hotspot | null>(null);
-  const mapHref = `/atlas.html#aimag=${encodeURIComponent(eco.aimag)}`;
+  const mapHref = `/map?aimag=${encodeURIComponent(eco.aimag)}`;
 
   // Escape key, scroll lock, initial focus
   useEffect(() => {
