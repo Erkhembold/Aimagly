@@ -176,11 +176,9 @@ function atlas(){
   cam.position.set(at.x+dist*Math.cos(pitch)*Math.sin(yaw),at.y+dist*Math.sin(pitch),at.z+dist*Math.cos(pitch)*Math.cos(yaw));cam.lookAt(at);
   ren.render(sc,cam);requestAnimationFrame(loop)})();
 }
-setLayer('relief');
-const hm=decodeURIComponent(location.hash.slice(1)).match(/^aimag=(.+)$/);
-if(hm){const k=R.findIndex(r=>r.n.toLowerCase()===hm[1].toLowerCase());if(k>=0)sel=k}
-show(sel);
-try{atlas();if(hm)focus(sel)}catch(e){stage.insertAdjacentHTML('beforeend','<p style="position:absolute;top:45%;left:24px">The 3D map could not load. Use the region menu to browse all data.</p>')}
+setLayer('relief'); show(sel);
+const want=R.findIndex(r=>r.n===new URLSearchParams(location.search).get('aimag')); if(want>=0)show(want);
+try{atlas()}catch(e){stage.insertAdjacentHTML('beforeend','<p style="position:absolute;top:45%;left:24px">The 3D map could not load. Use the region menu to browse all data.</p>')}
 
 // Simulated imagery
 function draw(cv,type,after){
