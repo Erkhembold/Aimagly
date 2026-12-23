@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react";
 
 // Swap any image for your own photo (put it in /public).
 export const SLIDES = [
-  { img: "/slide-1.svg", pos: "50% 50%", h: ["Visual Satellite", "Exploration"], s: "Explore your own province using toggleable Relief, NDVI, and Risk maps that turn real satellite data into clear visuals." },
+  { img: "/slide-1.svg", pos: "50% 50%", h: ["Visual Satellite", "Exploration"], s: "Explore your own province using toggleable Relief, Greenness, and Risk maps that turn real satellite data into clear visuals." },
   { img: "/slide-2.svg", pos: "50% 50%", h: ["Locally Grounded", "Science Lessons"], s: "Learn biology, chemistry, and climate science tied directly to Mongolia’s ecosystems and changing landscapes." },
   { img: "/hero.jpg", pos: "50% 90%", h: ["Student-First", "Accessibility"], s: "Built for middle and high school students—zero academic jargon, just clear visuals, quick quizzes, and real climate action." },
 ];

@@ -2,7 +2,7 @@ import Navbar from "../../components/Navbar";
 import Atlas3D from "../../components/Atlas3D";
 import Footer from "../../components/Footer";
 
-export const metadata = { title: "Map — Aimagly", description: "Explore Mongolia’s aimags in 3D with relief, NDVI and risk layers." };
+export const metadata = { title: "Map — Aimagly", description: "Explore Mongolia’s aimags in 3D with relief, greenness and risk layers." };
 
 export default function MapPage() {
   return (

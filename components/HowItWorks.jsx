@@ -21,14 +21,14 @@ function LayerMock() {
   return (
     <div className="flex h-full flex-col justify-center gap-5">
       <div className={`flex justify-between gap-1 rounded-full p-1 text-xs font-medium ${card}`}>
-        {["Relief", "NDVI", "Risk"].map((l) => (
-          <span key={l} className={`flex-1 rounded-full py-2 text-center ${l === "NDVI" ? "bg-[var(--sage)] text-white" : "opacity-60"}`}>{l}</span>
+        {["Relief", "Greenness", "Risk"].map((l) => (
+          <span key={l} className={`flex-1 rounded-full py-2 text-center ${l === "Greenness" ? "bg-[var(--sage)] text-white" : "opacity-60"}`}>{l}</span>
         ))}
       </div>
       <div className={`p-4 ${card}`}>
-        <p className="text-xs font-semibold">NDVI: 0.62 • 5-yr trend</p>
+        <p className="text-xs font-semibold">Greenness Score: 62/100 • 5-yr trend</p>
         <div className="mt-3 h-2 rounded-full bg-[var(--line)]"><div className="h-2 w-[62%] rounded-full bg-[var(--sage)]" /></div>
-        <p className="mt-2 text-[11px] opacity-55">Sample values</p>
+        <p className="mt-2 text-[11px] opacity-55">Example only</p>
       </div>
     </div>
   );
@@ -47,7 +47,7 @@ function LessonMock() {
 
 const STEPS = [
   { title: "Hover & Pick an Aimag", Mock: PickMock, text: "Hover over any of Mongolia’s 21 aimags or Ulaanbaatar to preview its live ecosystem and climate profile." },
-  { title: "Switch the Satellite Layer", Mock: LayerMock, text: "Toggle between Relief, NDVI, and Risk to see where plants are thriving, drying out, or facing land pressure." },
+  { title: "Switch the Satellite Layer", Mock: LayerMock, text: "Toggle between Relief, Greenness, and Risk to see where plants are thriving, drying out, or facing land pressure." },
   { title: "Read & Complete the Lesson", Mock: LessonMock, text: "Jump straight into a short, student-friendly climate, biology, or chemistry lesson and lock it in with a 1-question check." },
 ];
 
